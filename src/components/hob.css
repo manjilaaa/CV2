@@ -1,0 +1,16 @@
+/* components/HobbiesInterests.module.css */
+.hobbiesInterests {
+  margin-top: -5px;
+}
+.hobbiesInterests h1{
+    text-decoration: underline;
+    font-size: 20px;
+}
+.hobbiesInterests p {
+  margin-top: -12px;
+  font-size: 16px;
+}
+
+.hobbiesInterests b {
+  font-size: 15px;
+}

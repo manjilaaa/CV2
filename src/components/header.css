@@ -1,0 +1,53 @@
+/* components/Header.module.css */
+.top {
+  border-bottom: 3px solid black;
+  padding-bottom: 5px;
+}
+
+.contactInfo {
+  margin-left: 20px;
+  margin-top: -15px;
+}
+
+.contactInfo p {
+  font-size: 16px;
+}
+
+.icon i {
+  margin-right: 8px;
+}
+.icon a {
+  color: #0066cc; /* Blue color */
+  text-decoration: underline;
+
+}
+
+/* Media queries */
+@media (max-width: 480px) {
+  .icon {
+    font-size: 0.85rem;
+  }
+  
+  .icon a {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .icon {
+    font-size: 0.8rem;
+  }
+  
+  .icon i {
+    font-size: 0.9rem;
+    margin-right: 6px;
+  }
+  
+  .icon a {
+    font-size: 0.7rem;
+  }
+  
+  .contactInfo {
+    gap: 2px;
+  }
+}

@@ -1,0 +1,12 @@
+.P-summary{
+   margin-top: -5px;
+}
+.P-summary h1{
+    text-decoration: underline;
+    color: #0b1d59;
+    font-size: 20px;
+}
+.P-summary p {
+  margin-top: -4px;
+  font-size: 16px;
+}

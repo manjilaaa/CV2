@@ -1,0 +1,39 @@
+
+.edu {
+  margin-top: -5px;
+}
+.edu h1{
+    text-decoration: underline;
+     font-size: 20px;
+
+}
+
+.edu h2 {
+  margin-top: -4px;
+  font-size: 16px;
+}
+
+.edu b {
+  font-size: 15px;
+}
+
+.edu ul {
+  margin-top: -10px;
+}
+
+.space {
+  margin-right: 300px;
+}
+
+/* Media queries */
+@media (max-width: 768px) {
+  .space {
+    margin-right: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .space {
+    margin-right: 20px;
+  }
+}
